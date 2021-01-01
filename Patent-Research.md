@@ -1,0 +1,2 @@
+# Introduction
+The main purpose of this wiki is to provide research techniques for patent research while investigating product opportunities. This will include helpful links, keyword search techniques, common acronym clarification, and much more. Refer to this wiki when conducting preliminary market research.
